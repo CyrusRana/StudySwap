@@ -1,0 +1,24 @@
+File or URL,Purpose,Open or run steps,Version,Access checked
+README.md,Setup architecture API and project handover,Read README then npm start,1.0.0,Local files
+server.js,Static server and API implementation,Run npm start,1.0.0,Local files
+public/index.html,Accessible app page,Open http://127.0.0.1:3000,1.0.0,Local only
+public/app.js,Browse booking and cancel UI,Served by app,1.0.0,Local files
+public/styles.css,Responsive visual design and UI states,Served by app,1.0.0,Local files
+public/styles.css,Responsive styles,Served by app,1.0.0,Local files
+project/stories-and-model.md,Stories assumptions and ER diagram,Open Markdown,1.0.0,Local files
+project/workbook-checkpoint-notes.md,Checkpoint narrative supplement to original workbook,Open Markdown,1.0.0,Local files
+project/worksheet-01.csv,Completed checkpoint 1 record,Open CSV,1.0.0,Local files
+project/worksheet-02.csv,Completed checkpoint 2 record,Open CSV,1.0.0,Local files
+project/worksheet-03.csv,Completed checkpoint 3 record,Open CSV,1.0.0,Local files
+project/worksheet-04.csv,Test scenarios,Open CSV,1.0.0,Local files
+project/worksheet-05.csv,Robustness fixes and risks,Open CSV,1.0.0,Local files
+project/worksheet-06.csv,Reproducible setup steps,Open CSV,1.0.0,Local files
+project/test-report.md,Automated test results and limits,Run npm test,1.0.0,Local files
+project/api-examples.md,Captured book-capacity-cancel-retry API exchange,Run npm test or follow request examples,1.0.0,Local files
+project/bug-log.md,Priority bug and risk log,Open Markdown,1.0.0,Local files
+project/release-notes.md,Version 1.0.0 change summary,Open Markdown,1.0.0,Local files
+project/demo-script.md,Three-minute demo outline,Follow steps in a local run,1.0.0,Local files
+project/evidence-log.csv,Evidence and outstanding checks,Open CSV,1.0.0,Local files
+project/source-inputs/,Untouched original brief PDF workbook seed and templates,Open source input files,Starter kit,Local files
+npm test,Integration test suite,Run npm test,1.0.0,Local command
+npm run reset,Restore seed data,Run npm run reset,1.0.0,Local command

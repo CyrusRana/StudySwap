@@ -1,0 +1,7 @@
+Route and method,Request,Success response,Validation,Error response
+GET /health,None,"200 {status:ok,service:studyswap}",No user data,500 on unexpected server error
+GET /api/sessions,None,"200 {sessions:[...booked,remaining]}",Capacity derived from active bookings,500 on store failure
+GET /api/sessions/{id},Path id,"200 {session:{...}}",ID must exist,404 unknown session
+GET /api/bookings,None,"200 {bookings:[...]}",Local-only unauthenticated list,500 on store failure
+POST /api/bookings,"{sessionId,alias}","201 {booking,session}",Known ID; alias 1-40 safe chars; capacity available; no active duplicate,400 invalid; 404 unknown session; 409 duplicate/full
+POST /api/bookings/{id}/cancel,Empty JSON,"200 {booking,session}",Booking ID must exist; idempotent,404 unknown booking

@@ -1,0 +1,8 @@
+Journey step,UI state,API call,Stored change,Expected result
+Open app,Loading then session cards,GET /api/sessions,Read only,Show topics and remaining seats
+Open app,Loading then saved places,GET /api/bookings,Read only,Show empty message or booking history
+Inspect session,Details modal with description time and live availability,GET /api/sessions/{id},Read only,Show details and offer booking when places remain
+Choose session,Booking dialog with focused alias input,None,No change,Keyboard can enter fictional alias
+Confirm booking,Button disabled while saving; inline error on failure,POST /api/bookings,Append active booking,Capacity falls by one and saved place appears
+Cancel active booking,Button action and refreshed cards,POST /api/bookings/{id}/cancel,Set status cancelled and cancelledAt,Capacity returns by one once
+API unavailable,Visible retry guidance,GET or POST request,No assumed change,User sees actionable error rather than dead end

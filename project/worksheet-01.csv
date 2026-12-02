@@ -1,0 +1,6 @@
+User story,Entity or field,Rule,Smallest proof,Open question
+Browse study topics,Session id title projectDay time,Only seeded sessions are listed,GET /api/sessions returns S1 S2 S3,What calendar date begins project Day 1?
+See places left,Session capacity and derived remaining,remaining equals capacity minus active bookings,Compare remaining before and after reserve,Which timezone should the learner declare?
+Reserve a place,Booking id sessionId alias status,Require known session and nonblank fictional alias,POST /api/bookings returns 201 and unique ID,Should aliases ever be editable?
+Avoid duplicate active booking,Booking sessionId alias status,Alias comparison is trimmed and case-insensitive,Second active same alias/session receives 409,Should cancelled alias be allowed to rebook? yes by current rule
+Cancel booking,Booking status cancelledAt,Cancel only releases capacity once,Repeat cancel returns same cancelled record,Should history expire? out of scope

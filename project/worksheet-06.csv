@@ -1,0 +1,10 @@
+Setup step,Command or file,Expected output,Troubleshooting
+Install runtime,Node.js 20 or newer, node --version reports v20+,Install Node LTS and reopen terminal
+Start app,npm start,Listening at http://127.0.0.1:3000,Set PORT if occupied
+Check API,Open /health,JSON status ok,Confirm server terminal has no startup error
+Browse,Open /,Three seeded session cards,Reset with npm run reset if needed
+Book,Choose session and fictional alias,Saved booking appears and remaining falls,Check terminal API status and browser network
+Restart,Stop and npm start,Booking is still visible,Confirm data/store.json exists
+Cancel,Choose Cancel place,Booking marked cancelled and place returns,Refresh page and check GET /api/sessions
+Reset,npm run reset,Seed sessions restored and bookings cleared,Stop app first if a custom store path is in use
+Run test suite,npm test,All automated integration checks pass,Use supported Node.js and free local test ports

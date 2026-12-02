@@ -1,0 +1,5 @@
+Bug ID,Cause,Fix,Regression test,Remaining risk
+R01,UI could otherwise send repeated clicks,Disable submit while request is pending; enforce duplicate/capacity server-side,T09 T11,Multiple server processes are not supported
+R02,Unsafe alias could be rendered as markup,Validate alias on server and render with textContent,T07,No authentication; local user can inspect all aliases
+R03,Repeated cancellation might release capacity twice,Store terminal cancelled status and only change active record,T13,Store corruption requires manual restore/reset
+R04,API errors could strand user,Inline booking errors and page-level retry guidance,T04 T06 T08,No offline queue; user must retry after server returns

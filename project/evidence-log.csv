@@ -1,0 +1,10 @@
+Requirement or test ID,Given or starting state,Action,Expected result,Actual result,Evidence file,Pass fail or not run,Next action
+P01,Node 24.13.1 installed,Run npm test including GET /health,Health JSON status ok,HTTP integration test T01 returned 200; app page served,project/test-report.md,Pass,Capture local screenshot if course requests it
+P02,Fresh isolated JSON store,GET /api/sessions,Three seeded sessions and remaining counts,Verified by automated T02,project/test-report.md,Pass,Add own browser screenshot for portfolio
+P03,One-place fixture,Issue two concurrent POST bookings,Only one booking succeeds,One 201 and one 409 in T11,project/test-report.md,Pass,Retest with database if adding multi-process mode
+P04,Booking created,Stop and restart server,Booking remains,Booking found after restart in T12,project/test-report.md,Pass,Run same steps in reviewer environment
+P05,Active booking,Cancel twice,Place released once,Two 200 responses and full capacity restored in T13,project/test-report.md,Pass,Manual demo optional
+P06,Keyboard and phone layout,Implementation only,Usable on narrow screen and keyboard,Not independently tested with devices/assistive tech,README.md,Not run,Do physical device and screen reader review
+P07,In-app browser check,Local browser tab request,App visible for manual screenshot,Browser bridge timed out before attaching; no screenshot claimed,project/test-report.md,Not run,Run locally and capture screenshot if the course needs one
+P08,S1 capacity boundary,Three active S1 bookings then fourth request,Refusal preserves count; cancel then same request succeeds,Test T15 observed 3x201; 409; count 3; cancel 200; retry 201; final count 3,project/api-examples.md,Pass,Reviewer can rerun npm test
+P09,Session discovery UI,Search and open-places filter,Find topics and hide full sessions,Controls update rendered cards and summary; automated T17 verifies wiring,public/app.js and project/test-report.md,Pass,Manual visual review remains useful on target device

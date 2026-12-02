@@ -1,0 +1,15 @@
+Test ID,Setup,Action,Expected,Actual and evidence
+T01,Server started,GET /health,200 healthy JSON,See test report
+T02,Seed store,GET /api/sessions,Three sessions and correct remaining,See test report
+T03,Seed store,GET unknown session,404,See test report
+T04,Server started,POST malformed JSON,400,See test report
+T05,Server started,POST missing session ID,400,See test report
+T06,Server started,POST blank alias,400,See test report
+T07,Server started,POST markup alias,400,See test report
+T08,Server started,POST unknown session,404,See test report
+T09,Existing active booking,POST same alias/session with case/space variation,409,See test report
+T10,Zero-capacity fixture,POST booking to zero-capacity session,409,See test report
+T11,One-place fixture,Send two simultaneous booking requests,One 201 and one 409,See test report
+T12,Create booking,Restart server and GET bookings,Booking remains,See test report
+T13,Active booking,Cancel twice then inspect session,200 both times; capacity released once,See test report
+T14,No such booking,Cancel unknown booking,404,See test report
