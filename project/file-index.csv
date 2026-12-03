@@ -4,7 +4,6 @@ server.js,Static server and API implementation,Run npm start,1.0.0,Local files
 public/index.html,Accessible app page,Open http://127.0.0.1:3000,1.0.0,Local only
 public/app.js,Browse booking and cancel UI,Served by app,1.0.0,Local files
 public/styles.css,Responsive visual design and UI states,Served by app,1.0.0,Local files
-public/styles.css,Responsive styles,Served by app,1.0.0,Local files
 project/stories-and-model.md,Stories assumptions and ER diagram,Open Markdown,1.0.0,Local files
 project/workbook-checkpoint-notes.md,Checkpoint narrative supplement to original workbook,Open Markdown,1.0.0,Local files
 project/worksheet-01.csv,Completed checkpoint 1 record,Open CSV,1.0.0,Local files
@@ -22,3 +21,4 @@ project/evidence-log.csv,Evidence and outstanding checks,Open CSV,1.0.0,Local fi
 project/source-inputs/,Untouched original brief PDF workbook seed and templates,Open source input files,Starter kit,Local files
 npm test,Integration test suite,Run npm test,1.0.0,Local command
 npm run reset,Restore seed data,Run npm run reset,1.0.0,Local command
+project/evidence/test-run-2026-12-03.png,Genuine terminal evidence for the passing integration suite and health check,Open the PNG; it shows the npm test summary and GET /health status 200,1.0.0,Included in public repository

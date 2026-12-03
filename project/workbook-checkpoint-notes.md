@@ -8,7 +8,7 @@ Use this alongside the untouched workbook in `source-inputs/student-workbook.doc
 
 **Smallest proof:** `GET /health` returns `{"status":"ok","service":"studyswap"}`; `GET /` serves the page. The health check proves process startup only. Automated HTTP proof is T01 in `test-report.md`. Diagram and setup steps are in `README.md`.
 
-**Evidence:** `project/test-report.md`, `stories-and-model.md`, `README.md`. Capture a screenshot on your machine if the reviewer specifically requires an image of the health check; no screenshot is represented as captured here.
+**Evidence:** `project/test-report.md`, `stories-and-model.md`, `README.md`, and `project/evidence/test-run-2026-12-03.png`. The terminal capture shows the test run passing 17 checks and the health endpoint returning 200. It is not a separate browser or mobile-device audit.
 
 ## Checkpoint 2 — Define API and storage
 
@@ -36,6 +36,6 @@ Use this alongside the untouched workbook in `source-inputs/student-workbook.doc
 
 ## Checkpoint 6 — Ship reproducibly
 
-**Clean run:** Extract the project; install Node 20+; run `npm start`; browse `http://127.0.0.1:3000`; book, restart, and cancel. `npm run reset` restores seed data; `npm test` runs 15 HTTP integration checks. Commands and troubleshooting are in `README.md` and `worksheet-06.csv`.
+**Clean run:** Extract the project; install Node 20+; run `npm start`; browse `http://127.0.0.1:3000`; book, restart, and cancel. `npm run reset` restores seed data; `npm test` runs 17 HTTP integration checks. Commands and troubleshooting are in `README.md` and `worksheet-06.csv`.
 
-**Demo:** `demo-script.md` is a three-minute recording outline, not a claim that a video was recorded. AI assistance by Codex is disclosed in the README. Add your own alias, learning goal, weekly schedule, reflection, screenshot, and any peer feedback you actually obtain before submission.
+**Demo:** `demo-script.md` is a three-minute recording outline, not a claim that a video was recorded. AI assistance by Codex is disclosed in the README. Complete any learner-specific workbook reflections and add peer feedback only if you actually obtain it. The health and test terminal capture is included. The portal demo recording remains to be made; the PDF says a video is optional.

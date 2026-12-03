@@ -83,4 +83,4 @@ The JSON file and single-process event loop protect capacity checks for this loc
 
 - The supplied original brief, workbook, seed, PDF, and blank templates are preserved in `project/source-inputs/`. Completed project-specific worksheet copies and checkpoint notes are in `project/`.
 - AI assistance disclosure: Codex helped implement the app, integration tests, and project documentation. Review the code, add your own observations and peer feedback, and be ready to explain the design before submitting.
-- No screenshot or external public link is fabricated. Capture a local health/app screenshot and check reviewer access yourself if your course submission requires those items.
+- Evidence: `project/evidence/test-run-2026-12-03.png` is a genuine PowerShell capture showing `GET /health` status 200 and 17 tests passed, 0 failed. It proves the automated health check and test run; it is not a separate manual browser or physical-device accessibility audit. The GitHub repository is public at https://github.com/CyrusRana/StudySwap.

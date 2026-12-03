@@ -1,6 +1,6 @@
 # StudySwap test report
 
-Run command: `npm test` (Node.js 24.13.1, npm 11.8.0). The Node built-in test runner launched the actual HTTP service against an isolated temporary JSON store. The observed run completed with 17 tests passed and 0 failed. The suite is repeatable and does not touch learner data.
+Run command: `npm test` (Node.js 24.13.1, npm 11.8.0). Re-run from the StudySwap repository on 2026-12-03 completed with 17 tests passed and 0 failed. The Node built-in test runner launched the actual HTTP service against an isolated temporary JSON store. The suite is repeatable and does not touch learner data. A genuine PowerShell capture from the same date, showing `/health` status 200 and the 17/17 summary, is saved at `project/evidence/test-run-2026-12-03.png`. The capture was cropped to remove the local Windows account path.
 
 | ID | Check | Result |
 |---|---|---|
